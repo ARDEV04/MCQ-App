@@ -58,39 +58,37 @@ Admin can register with role = admin (manually choose in registration form).
 ## Folder Structure
 ```
 mcq-test-site/
-  README.md
-  package.json
-  server/
-    package.json
-    .env.example
-    src/
-      index.js
-      db.js
-      auth.js
-      roles.js
-      routes/
-        auth.js
-        exams.js
-        attempts.js
-  client/
-    package.json
-    index.html
-    vite.config.js
-    src/
-      main.jsx
-      App.jsx
-      api.js
-      components/
-        Navbar.jsx
-      pages/
-        Login.jsx
-        Register.jsx
-        AdminDashboard.jsx
-        CreateExam.jsx
-        ManageExam.jsx
-        StudentDashboard.jsx
-        TakeExam.jsx
-        MyResults.jsx
+├─ client/
+│ ├─ src/
+│ │ ├─ components/
+│ │ ├─ pages/
+│ │ ├─ api.js
+│ │ ├─ App.jsx
+│ │ └─ main.jsx
+│ ├─ index.html
+│ ├─ package.json
+│ ├─ package-lock.json
+│ └─ vite.config.js
+│
+├─ server/
+│ ├─ data/
+│ │ └─ app.db # ← SQLite database file (auto-created)
+│ ├─ src/
+│ │ ├─ routes/
+│ │ │ ├─ attempts.js # student attempts APIs
+│ │ │ ├─ auth.js # auth (register/login) APIs
+│ │ │ └─ exams.js # admin exam mgmt APIs
+│ │ ├─ auth.js # auth middleware (JWT + role checks)
+│ │ ├─ db.js # SQLite connection + schema
+│ │ ├─ index.js # Express app entry point
+│ │ └─ roles.js # role constants
+│ ├─ .env # ← create this (JWT_SECRET etc.)
+│ └─ .env.example
+│
+├─ .gitignore
+├─ package.json # root scripts (dev/build/start)
+├─ package-lock.json
+└─ README.md
 ```
 
 ## Default Ports
