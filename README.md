@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# MCQ-App
-=======
 # MCQ Test Website (Single Host Deployment)
 
 This is a full-stack MCQ Test website where:
@@ -100,4 +97,3 @@ mcq-test-site/
 - Serve over HTTPS in production if possible.
 - Consider rate-limiting and input validation for high-traffic deployments.
 
->>>>>>> d841a22 (Initial commit of MCQ Test Site)
